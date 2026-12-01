@@ -124,15 +124,14 @@ gtag('config','G-GCPBCFHWW5');
       <label><input type="radio" name="talk1_participou" value="parte"><span>Só uma parte</span></label>
       <label><input type="radio" name="talk1_participou" value="nao"><span>Não</span></label>
     </div>
-      <label>O tema é relevante pro seu negócio?
-        <span class="dica">Se não participou, pode responder pelo tema mesmo.</span></label>
+      <div class="se-sim" data-de="talk1_participou" hidden>
+      <label>O tema é relevante pro seu negócio?</label>
     <div class="linha-opcoes">
       <label><input type="radio" name="talk1_relevante" value="sim"><span>Sim</span></label>
       <label><input type="radio" name="talk1_relevante" value="mais_ou_menos"><span>Mais ou menos</span></label>
       <label><input type="radio" name="talk1_relevante" value="nao"><span>Não</span></label>
     </div>
-      <label>Quanto ela contribuiu pra você?
-        <span class="dica">Só se você participou.</span></label>
+      <label>Quanto ela contribuiu pra você?</label>
     <div class="notas">
       <label><input type="radio" name="talk1_contribuiu" value="1"><span>1</span></label>
       <label><input type="radio" name="talk1_contribuiu" value="2"><span>2</span></label>
@@ -141,6 +140,20 @@ gtag('config','G-GCPBCFHWW5');
       <label><input type="radio" name="talk1_contribuiu" value="5"><span>5</span></label>
     </div>
     <div class="pontas"><span>1 · Pouco</span><span>5 · Muito</span></div>
+      </div>
+      <div class="se-nao" data-de="talk1_participou" hidden>
+      <label>Por que não participou?
+        <span class="dica">Pode marcar mais de uma.</span></label>
+      <div class="opcoes">
+        <label><input type="checkbox" name="talk1_motivo" value="sozinha"><span>Estava sozinha no estande</span></label>
+        <label><input type="checkbox" name="talk1_motivo" value="sem_interesse"><span>Não tive interesse</span></label>
+        <label><input type="checkbox" name="talk1_motivo" value="estande_cheio"><span>O estande estava cheio</span></label>
+        <label><input type="checkbox" name="talk1_motivo" value="nao_soube"><span>Não soube</span></label>
+        <label><input type="checkbox" name="talk1_motivo" value="horario"><span>Horário ruim</span></label>
+      </div>
+      <label for="talk1_motivo_texto">Quer contar mais?</label>
+      <textarea id="talk1_motivo_texto" name="talk1_motivo_texto"></textarea>
+      </div>
     </div>
 
     <div class="bloco">
@@ -152,15 +165,14 @@ gtag('config','G-GCPBCFHWW5');
       <label><input type="radio" name="talk2_participou" value="parte"><span>Só uma parte</span></label>
       <label><input type="radio" name="talk2_participou" value="nao"><span>Não</span></label>
     </div>
-      <label>O tema é relevante pro seu negócio?
-        <span class="dica">Se não participou, pode responder pelo tema mesmo.</span></label>
+      <div class="se-sim" data-de="talk2_participou" hidden>
+      <label>O tema é relevante pro seu negócio?</label>
     <div class="linha-opcoes">
       <label><input type="radio" name="talk2_relevante" value="sim"><span>Sim</span></label>
       <label><input type="radio" name="talk2_relevante" value="mais_ou_menos"><span>Mais ou menos</span></label>
       <label><input type="radio" name="talk2_relevante" value="nao"><span>Não</span></label>
     </div>
-      <label>Quanto ela contribuiu pra você?
-        <span class="dica">Só se você participou.</span></label>
+      <label>Quanto ela contribuiu pra você?</label>
     <div class="notas">
       <label><input type="radio" name="talk2_contribuiu" value="1"><span>1</span></label>
       <label><input type="radio" name="talk2_contribuiu" value="2"><span>2</span></label>
@@ -169,6 +181,20 @@ gtag('config','G-GCPBCFHWW5');
       <label><input type="radio" name="talk2_contribuiu" value="5"><span>5</span></label>
     </div>
     <div class="pontas"><span>1 · Pouco</span><span>5 · Muito</span></div>
+      </div>
+      <div class="se-nao" data-de="talk2_participou" hidden>
+      <label>Por que não participou?
+        <span class="dica">Pode marcar mais de uma.</span></label>
+      <div class="opcoes">
+        <label><input type="checkbox" name="talk2_motivo" value="sozinha"><span>Estava sozinha no estande</span></label>
+        <label><input type="checkbox" name="talk2_motivo" value="sem_interesse"><span>Não tive interesse</span></label>
+        <label><input type="checkbox" name="talk2_motivo" value="estande_cheio"><span>O estande estava cheio</span></label>
+        <label><input type="checkbox" name="talk2_motivo" value="nao_soube"><span>Não soube</span></label>
+        <label><input type="checkbox" name="talk2_motivo" value="horario"><span>Horário ruim</span></label>
+      </div>
+      <label for="talk2_motivo_texto">Quer contar mais?</label>
+      <textarea id="talk2_motivo_texto" name="talk2_motivo_texto"></textarea>
+      </div>
     </div>
 
     <div class="bloco">
@@ -178,11 +204,24 @@ gtag('config','G-GCPBCFHWW5');
       <label><input type="radio" name="pitch_participou" value="sim" required><span>Sim</span></label>
       <label><input type="radio" name="pitch_participou" value="nao"><span>Não</span></label>
     </div>
-      <label for="pitch_porque_nao">Se não fez, por quê?</label>
-      <textarea id="pitch_porque_nao" name="pitch_porque_nao"></textarea>
-      <label for="pitch_como_foi">Se fez, como foi pra você?
+      <div class="se-sim" data-de="pitch_participou" hidden>
+      <label for="pitch_como_foi">Como foi pra você?
         <span class="dica">O que deu certo, o que travou, o que você ouviu das outras.</span></label>
       <textarea id="pitch_como_foi" name="pitch_como_foi"></textarea>
+      </div>
+      <div class="se-nao" data-de="pitch_participou" hidden>
+      <label>Por que não participou?
+        <span class="dica">Pode marcar mais de uma.</span></label>
+      <div class="opcoes">
+        <label><input type="checkbox" name="pitch_motivo" value="sozinha"><span>Estava sozinha no estande</span></label>
+        <label><input type="checkbox" name="pitch_motivo" value="sem_interesse"><span>Não tive interesse</span></label>
+        <label><input type="checkbox" name="pitch_motivo" value="estande_cheio"><span>O estande estava cheio</span></label>
+        <label><input type="checkbox" name="pitch_motivo" value="nao_soube"><span>Não soube</span></label>
+        <label><input type="checkbox" name="pitch_motivo" value="horario"><span>Horário ruim</span></label>
+      </div>
+      <label for="pitch_motivo_texto">Quer contar mais?</label>
+      <textarea id="pitch_motivo_texto" name="pitch_motivo_texto"></textarea>
+      </div>
     </div>
 
     <div class="bloco">
@@ -262,6 +301,25 @@ gtag('config','G-GCPBCFHWW5');
     </p>
   </form>
 
+<script>
+// Questionário dinâmico (pedido da Sarah 01/12): quem participou vê "como foi",
+// quem não participou vê os motivos. Sem JS, tudo fica escondido mas o envio
+// funciona; por isso o fallback abaixo mostra tudo se o script não rodar.
+(function () {
+  var blocos = document.querySelectorAll('[data-de]');
+  function atualiza() {
+    blocos.forEach(function (b) {
+      var m = document.querySelector('input[name="' + b.dataset.de + '"]:checked');
+      var v = m ? m.value : '';
+      var sim = v === 'sim' || v === 'parte';
+      b.hidden = b.classList.contains('se-sim') ? !sim : v !== 'nao';
+    });
+  }
+  document.addEventListener('change', atualiza);
+  atualiza();
+})();
+</script>
+<noscript><style>[data-de]{display:block!important}</style></noscript>
   <footer><a href="/">sarahhirota.com</a></footer>
 </main>
 </body>
