@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como foi o 3º Destrava pra você? | Sarah Hirota</title>
+<meta name="description" content="Avaliação do 3º Destrava na Feirinha Ditacuja, 29/11. Menos de 5 minutos.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Identidade do Destrava, não a da Umie: quem responde acabou de passar um
+   domingo cercado dessas cores, nos cards, no cartaz e nos stories. Tokens
+   copiados como na página da corrida, porque a página é arquivo solto sem build. */
+:root{
+  --creme:#FFF9EF; --teal:#14505A; --teal-escuro:#0d3841;
+  --verde:#87A58F; --terracota:#D45B3D;
+  --tinta:#22333a; --tinta-fraca:#6b7c83; --linha:#e2dcd0; --branco:#fff;
+  --fonte:'Montserrat',ui-sans-serif,'Segoe UI',sans-serif;
+  --e3:12px; --e4:16px; --e5:24px; --e6:32px; --e7:48px;
+  --raio:16px; --raio-g:28px;
+  --sombra:0 12px 32px rgba(20,80,90,.10);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--tinta);
+     font-family:var(--fonte);font-size:17px;line-height:1.55}
+.wrap{max-width:640px;margin:0 auto;padding:var(--e6) var(--e5) var(--e7)}
+h1{color:var(--teal);font-size:clamp(1.8rem,5vw,2.4rem);font-weight:800;
+   line-height:1.15;margin:0 0 var(--e4)}
+.lede{margin:0 0 var(--e6);max-width:52ch}
+.eyebrow{font-weight:700;font-size:.8125rem;letter-spacing:.14em;
+         text-transform:uppercase;color:var(--terracota);margin:0 0 var(--e3)}
+form{background:var(--branco);border-radius:var(--raio-g);box-shadow:var(--sombra);
+     padding:var(--e6)}
+label{display:block;font-weight:700;color:var(--teal);margin:var(--e5) 0 6px}
+label:first-of-type{margin-top:0}
+.dica{display:block;font-weight:500;font-size:.9rem;color:var(--tinta-fraca);margin-top:2px}
+input[type=text],textarea{
+  width:100%;padding:12px 14px;border:1.5px solid var(--linha);border-radius:var(--raio);
+  font-family:var(--fonte);font-size:16px;color:var(--tinta);background:var(--branco)}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:transparent}
+/* Nota como botão: no celular, digitar número é fricção e fricção derruba resposta. */
+/* A fileira ocupa a largura toda: as legendas das pontas usam space-between e,
+   com os botões amontoados à esquerda, o "5 · Superou" ficava sozinho lá na direita. */
+.notas{display:flex;justify-content:space-between;gap:8px;margin-top:8px;align-items:center}
+.notas label{margin:0;display:inline-flex}
+.notas input{position:absolute;opacity:0;width:0;height:0}
+.notas span{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:48px;
+  border:1.5px solid var(--linha);border-radius:999px;cursor:pointer;font-weight:700;font-size:1.05rem}
+.notas input:checked + span{background:var(--teal);border-color:var(--teal);color:var(--branco)}
+.notas input:focus-visible + span{outline:2px solid var(--terracota);outline-offset:2px}
+.pontas{display:flex;justify-content:space-between;gap:var(--e4);
+        margin-top:10px;font-size:.82rem;color:var(--tinta-fraca)}
+.pontas span{flex:0 1 auto;max-width:46%}
+.pontas span:last-child{text-align:right}
+.opcoes{margin-top:8px}
+.opcoes label{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px;
+              font-weight:500;color:var(--tinta)}
+.opcoes input{margin-top:3px;width:20px;height:20px;flex:none;accent-color:var(--teal)}
+.caixa{background:rgba(212,91,61,.07);border-left:4px solid var(--terracota);
+       padding:var(--e4) var(--e5);border-radius:var(--raio);margin-top:var(--e6)}
+.caixa > label:first-of-type{margin-top:0}
+button{margin-top:var(--e6);width:100%;padding:16px;border:0;border-radius:999px;
+  background:var(--teal);color:var(--branco);font-family:var(--fonte);font-weight:700;
+  font-size:1.05rem;cursor:pointer}
+button:hover{background:var(--teal-escuro)}
+.escondido{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lgpd{margin:var(--e5) 0 0;font-size:.8rem;line-height:1.5;color:var(--tinta-fraca)}
+.lgpd b{color:var(--tinta)}
+.lgpd a{color:var(--teal)}
+footer{margin-top:var(--e6);text-align:center;font-size:.85rem;color:var(--tinta-fraca)}
+footer a{color:var(--teal)}
+</style>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GCPBCFHWW5"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-GCPBCFHWW5');
+</script>
+<style>
+.bloco{border-top:1.5px solid var(--linha);margin-top:var(--e6);padding-top:var(--e5)}
+.bloco h2{color:var(--terracota);font-size:1.15rem;margin:0 0 4px}
+.bloco .quem{margin:0 0 var(--e4);color:var(--tinta-fraca);font-size:.92rem}
+.linha-opcoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.linha-opcoes label{margin:0;display:inline-flex}
+.linha-opcoes input{position:absolute;opacity:0;width:0;height:0}
+.linha-opcoes span{display:inline-flex;align-items:center;padding:10px 16px;
+  border:1.5px solid var(--linha);border-radius:999px;cursor:pointer;font-weight:600;font-size:.95rem}
+.linha-opcoes input:checked + span{background:var(--teal);border-color:var(--teal);color:var(--branco)}
+.linha-opcoes input:focus-visible + span{outline:2px solid var(--terracota);outline-offset:2px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">Menos de 5 minutos</p>
+  <h1>Como foi o 3º Destrava pra você?</h1>
+  <p class="lede">
+    Queremos saber o que funcionou no domingo, 29/11, na Feirinha Ditacuja, e o que
+    dá pra fazer melhor. É isso que vai desenhar a próxima edição. Pode ser sincera.
+  </p>
+
+  <form method="POST" action="https://tb.unagi-ag.work/avaliacao-destrava-3">
+    <div class="escondido" aria-hidden="true">
+      <label for="empresa_site">Site da empresa</label>
+      <input type="text" id="empresa_site" name="empresa_site" tabindex="-1" autocomplete="off">
+    </div>
+
+    <label for="nome">Seu nome</label>
+    <input type="text" id="nome" name="nome" required autocomplete="name">
+
+    <label for="negocio">Nome do seu negócio</label>
+    <input type="text" id="negocio" name="negocio" autocomplete="organization">
+
+    <div class="bloco">
+      <h2>Talk 1: A loja perfeita para o fim de ano</h2>
+      <p class="quem">com a Ana Daly</p>
+      <label>Você participou dessa talk?</label>
+    <div class="linha-opcoes">
+      <label><input type="radio" name="talk1_participou" value="sim" required><span>Sim</span></label>
+      <label><input type="radio" name="talk1_participou" value="parte"><span>Só uma parte</span></label>
+      <label><input type="radio" name="talk1_participou" value="nao"><span>Não</span></label>
+    </div>
+      <label>O tema é relevante pro seu negócio?
+        <span class="dica">Se não participou, pode responder pelo tema mesmo.</span></label>
+    <div class="linha-opcoes">
+      <label><input type="radio" name="talk1_relevante" value="sim"><span>Sim</span></label>
+      <label><input type="radio" name="talk1_relevante" value="mais_ou_menos"><span>Mais ou menos</span></label>
+      <label><input type="radio" name="talk1_relevante" value="nao"><span>Não</span></label>
+    </div>
+      <label>Quanto ela contribuiu pra você?
+        <span class="dica">Só se você participou.</span></label>
+    <div class="notas">
+      <label><input type="radio" name="talk1_contribuiu" value="1"><span>1</span></label>
+      <label><input type="radio" name="talk1_contribuiu" value="2"><span>2</span></label>
+      <label><input type="radio" name="talk1_contribuiu" value="3"><span>3</span></label>
+      <label><input type="radio" name="talk1_contribuiu" value="4"><span>4</span></label>
+      <label><input type="radio" name="talk1_contribuiu" value="5"><span>5</span></label>
+    </div>
+    <div class="pontas"><span>1 · Pouco</span><span>5 · Muito</span></div>
+    </div>
+
+    <div class="bloco">
+      <h2>Talk 2: Balanço de 2026 e plano para 2027</h2>
+      <p class="quem">com a Sandra Chicaler e a Veridiana Lutti</p>
+      <label>Você participou dessa talk?</label>
+    <div class="linha-opcoes">
+      <label><input type="radio" name="talk2_participou" value="sim" required><span>Sim</span></label>
+      <label><input type="radio" name="talk2_participou" value="parte"><span>Só uma parte</span></label>
+      <label><input type="radio" name="talk2_participou" value="nao"><span>Não</span></label>
+    </div>
+      <label>O tema é relevante pro seu negócio?
+        <span class="dica">Se não participou, pode responder pelo tema mesmo.</span></label>
+    <div class="linha-opcoes">
+      <label><input type="radio" name="talk2_relevante" value="sim"><span>Sim</span></label>
+      <label><input type="radio" name="talk2_relevante" value="mais_ou_menos"><span>Mais ou menos</span></label>
+      <label><input type="radio" name="talk2_relevante" value="nao"><span>Não</span></label>
+    </div>
+      <label>Quanto ela contribuiu pra você?
+        <span class="dica">Só se você participou.</span></label>
+    <div class="notas">
+      <label><input type="radio" name="talk2_contribuiu" value="1"><span>1</span></label>
+      <label><input type="radio" name="talk2_contribuiu" value="2"><span>2</span></label>
+      <label><input type="radio" name="talk2_contribuiu" value="3"><span>3</span></label>
+      <label><input type="radio" name="talk2_contribuiu" value="4"><span>4</span></label>
+      <label><input type="radio" name="talk2_contribuiu" value="5"><span>5</span></label>
+    </div>
+    <div class="pontas"><span>1 · Pouco</span><span>5 · Muito</span></div>
+    </div>
+
+    <div class="bloco">
+      <h2>Pitch</h2>
+      <label>Você fez o seu pitch?</label>
+    <div class="linha-opcoes">
+      <label><input type="radio" name="pitch_participou" value="sim" required><span>Sim</span></label>
+      <label><input type="radio" name="pitch_participou" value="nao"><span>Não</span></label>
+    </div>
+      <label for="pitch_porque_nao">Se não fez, por quê?</label>
+      <textarea id="pitch_porque_nao" name="pitch_porque_nao"></textarea>
+      <label for="pitch_como_foi">Se fez, como foi pra você?
+        <span class="dica">O que deu certo, o que travou, o que você ouviu das outras.</span></label>
+      <textarea id="pitch_como_foi" name="pitch_como_foi"></textarea>
+    </div>
+
+    <div class="bloco">
+      <h2>Próximas edições</h2>
+      <label for="sugestoes">Que sugestão você deixa pros próximos encontros?
+        <span class="dica">Tema, formato, horário, o que faltou. Crítica aqui vale mais que elogio.</span></label>
+      <textarea id="sugestoes" name="sugestoes"></textarea>
+
+      <label>Como você soube do Destrava?</label>
+      <div class="opcoes">
+        <label><input type="radio" name="como_soube" value="feira" required>
+          <span>Pelo Wellington ou pela organização da Feira</span></label>
+        <label><input type="radio" name="como_soube" value="whatsapp">
+          <span>Pelo WhatsApp da Sandrinha ou das organizadoras do Destrava</span></label>
+        <label><input type="radio" name="como_soube" value="instagram">
+          <span>Pelo Instagram</span></label>
+        <label><input type="radio" name="como_soube" value="no_dia">
+          <span>No dia, lá na feira</span></label>
+      </div>
+    </div>
+
+    <div class="caixa">
+      <label for="comentario">Deixa um comentário sobre o Destrava?
+        <span class="dica">Uma ou duas frases, do seu jeito.</span></label>
+      <textarea id="comentario" name="comentario"></textarea>
+
+      <label>Podemos divulgar o seu comentário?</label>
+      <div class="opcoes">
+        <label><input type="radio" name="autoriza" value="nome">
+          <span>Pode divulgar com o meu nome e o meu @</span></label>
+        <label><input type="radio" name="autoriza" value="anonimo">
+          <span>Pode divulgar sem me identificar</span></label>
+        <label><input type="radio" name="autoriza" value="nao">
+          <span>Prefiro que não seja divulgado</span></label>
+      </div>
+
+      <label for="instagram">Seu @ do Instagram
+        <span class="dica">Só se você autorizou divulgar com o seu nome.</span></label>
+      <input type="text" id="instagram" name="instagram" placeholder="@seunegocio">
+    </div>
+
+    <button type="submit">Enviar</button>
+<script>
+// 31/08/2026: a Lucimara mandou a mesma avaliação QUATRO vezes em 14 segundos.
+// A página não devolvia nada ao clicar, então ela achou que não tinha ido e
+// clicou de novo. Cada clique virou um registro, um aviso pra Sarah e uma
+// mensagem no grupo das organizadoras.
+// Aqui é a primeira barreira: o botão trava e diz que está enviando. A garantia
+// mesmo está no servidor, que ignora reenvio idêntico (clique duplo rápido e
+// reenvio do navegador passam por baixo disto).
+(function () {
+  var f = document.currentScript.closest('form');
+  if (!f) return;
+  var enviado = false;
+  f.addEventListener('submit', function (ev) {
+    if (enviado) { ev.preventDefault(); return; }
+    enviado = true;
+    var b = f.querySelector('button[type=submit]');
+    // NÃO desabilitar aqui dentro: botão disabled durante o evento de submit
+    // faz alguns navegadores cancelarem o envio, e aí a pessoa perde a resposta
+    // inteira. Troco o texto agora e desabilito no próximo tique, quando o POST
+    // já saiu.
+    if (b) b.textContent = 'Enviando...';
+    setTimeout(function () { if (b) b.disabled = true; }, 0);
+  });
+})();
+</script>
+
+    <p class="lgpd">
+      <b>Sobre os seus dados.</b> Quem coleta essas respostas é a Sarah Hirota,
+      e o objetivo é melhorar o Destrava. O que você escrever fica guardado no
+      servidor dela e é lido pela equipe que organiza o Destrava. Fora dessa equipe,
+      não vai para mais ninguém, e seu comentário só vira público se você autorizar acima. Você pode pedir para ver, corrigir ou apagar o
+      que enviou a qualquer momento, escrevendo para
+      <a href="mailto:unagi.sarah@gmail.com">unagi.sarah@gmail.com</a>.
+      Ao enviar, você concorda com isso.
+    </p>
+  </form>
+
+  <footer><a href="/">sarahhirota.com</a></footer>
+</main>
+</body>
+</html>
